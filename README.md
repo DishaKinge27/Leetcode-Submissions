@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/DishaKinge27/Leetcode-Submissions/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0075-sort-colors](https://github.com/DishaKinge27/Leetcode-Submissions/tree/master/0075-sort-colors) |
 | [0189-rotate-array](https://github.com/DishaKinge27/Leetcode-Submissions/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/DishaKinge27/Leetcode-Submissions/tree/master/0268-missing-number) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/DishaKinge27/Leetcode-Submissions/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -17,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/DishaKinge27/Leetcode-Submissions/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0075-sort-colors](https://github.com/DishaKinge27/Leetcode-Submissions/tree/master/0075-sort-colors) |
 | [0189-rotate-array](https://github.com/DishaKinge27/Leetcode-Submissions/tree/master/0189-rotate-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/DishaKinge27/Leetcode-Submissions/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Hash Table
@@ -34,9 +36,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/DishaKinge27/Leetcode-Submissions/tree/master/0075-sort-colors) |
 | [0268-missing-number](https://github.com/DishaKinge27/Leetcode-Submissions/tree/master/0268-missing-number) |
 ## Simulation
 |  |
 | ------- |
 | [2149-rearrange-array-elements-by-sign](https://github.com/DishaKinge27/Leetcode-Submissions/tree/master/2149-rearrange-array-elements-by-sign) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/DishaKinge27/Leetcode-Submissions/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/DishaKinge27/Leetcode-Submissions/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
