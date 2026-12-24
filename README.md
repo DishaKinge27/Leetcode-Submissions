@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/DishaKinge27/Leetcode-Submissions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/DishaKinge27/Leetcode-Submissions/tree/master/0027-remove-element) |
 | [0075-sort-colors](https://github.com/DishaKinge27/Leetcode-Submissions/tree/master/0075-sort-colors) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/DishaKinge27/Leetcode-Submissions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/DishaKinge27/Leetcode-Submissions/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/DishaKinge27/Leetcode-Submissions/tree/master/0268-missing-number) |
 | [0905-sort-array-by-parity](https://github.com/DishaKinge27/Leetcode-Submissions/tree/master/0905-sort-array-by-parity) |
@@ -25,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/DishaKinge27/Leetcode-Submissions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/DishaKinge27/Leetcode-Submissions/tree/master/0027-remove-element) |
 | [0075-sort-colors](https://github.com/DishaKinge27/Leetcode-Submissions/tree/master/0075-sort-colors) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/DishaKinge27/Leetcode-Submissions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/DishaKinge27/Leetcode-Submissions/tree/master/0189-rotate-array) |
 | [0905-sort-array-by-parity](https://github.com/DishaKinge27/Leetcode-Submissions/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/DishaKinge27/Leetcode-Submissions/tree/master/0922-sort-array-by-parity-ii) |
@@ -38,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/DishaKinge27/Leetcode-Submissions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/DishaKinge27/Leetcode-Submissions/tree/master/0268-missing-number) |
 ## Bit Manipulation
 |  |
